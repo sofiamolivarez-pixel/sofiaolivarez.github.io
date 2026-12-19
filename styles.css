@@ -47,7 +47,7 @@ color: gray;
     margin: auto 0;
     text-align: left;
     text-transform: uppercase;
-    color: lavender;
+    color: purple;
 }
 
     .location {
@@ -75,7 +75,7 @@ p {
 
 hr {
     height: 4px;
-    background: sage;
+    background: light green;
 }
 
 .container,
